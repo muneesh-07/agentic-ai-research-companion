@@ -39,3 +39,17 @@ uuid_utils==0.16.0
 websockets==16.0
 xxhash==3.7.0
 zstandard==0.25.0
+
+
+
+# --- Database & Cache ---
+asyncpg==0.30.0
+redis==5.2.1
+sqlalchemy==2.0.36          # optional, if you prefer ORM over raw asyncpg
+ 
+# --- FastAPI runtime ---
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+ 
+# --- Async utilities ---
+python-dotenv==1.2.2        # already in requirements, keep it
